@@ -1,0 +1,125 @@
+@import "tailwindcss/preflight";
+@tailwind vutilities;
+
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+/* ===== SCROLLBAR (Stylish) ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #111827;
+  border-radius: 10px;
+}
+
+/* ===== LINKS ===== */
+a {
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  @apply bg-black text-white px-4 py-2 rounded transition;
+}
+
+.btn:hover {
+  @apply bg-gray-800;
+}
+
+/* ===== CARD STYLE ===== */
+.card {
+  @apply bg-white rounded-xl shadow p-4 transition;
+}
+
+.card:hover {
+  @apply shadow-lg scale-[1.02];
+}
+
+/* ===== INPUT ===== */
+.input {
+  @apply border p-2 rounded w-full outline-none;
+}
+
+.input:focus {
+  @apply border-black;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  @apply bg-black text-white px-6 py-4 flex justify-between items-center;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  @apply bg-gray-900 text-white text-center p-6 mt-10;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  @apply bg-gray-100 p-10 rounded-xl text-center mb-8;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.hero p {
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+/* ===== PRODUCT GRID ===== */
+.grid-products {
+  @apply grid gap-6 md:grid-cols-3;
+}
+
+/* ===== PRODUCT IMAGE ===== */
+.product-img {
+  height: 160px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ===== PRICE ===== */
+.price {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+}
